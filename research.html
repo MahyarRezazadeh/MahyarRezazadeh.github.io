@@ -94,6 +94,14 @@
             <p>Federal grants can help communities reduce damage from future disasters, but receiving these funds often depends on whether local governments apply. This paper examines whether smaller counties are less likely to access funding through the Hazard Mitigation Grant Program (HMGP). Using 12,081 county&ndash;disaster declaration observations covering 2,767 counties and 736 tornado and severe-storm declarations between 1999 and 2021, and records of both successful and unsuccessful applications, I compare counties included in the same declaration. The smallest third of counties are 8.8 percentage points less likely to receive an HMGP project than larger counties, whose funding rate is 27.1%. The difference arises mainly because smaller counties apply less often, not because their applications are more often rejected. Fewer eligible local governments account for about two-fifths of the gap; fiscal resources do not explain the rest, and a federal reform reimbursing grant-management costs did not measurably reduce it. The gap is smaller in states where state agencies submit a larger share of applications.</p>
           </details>
         </li>
+        <li class="paper">
+          <p class="title"><a href="#abstract-helene" class="abstract-toggle" aria-controls="abstract-helene">The Insurance Protection Gap and Public Disaster Assistance: Evidence from Hurricane Helene</a></p>
+          <p class="meta">Under review</p>
+          <details id="abstract-helene">
+            <summary>Abstract</summary>
+            <p>The insurance protection gap arises not only from the absence of insurance but also from exclusions in existing insurance contracts. This paper examines the role of public disaster assistance in addressing peril-specific gaps in insurance coverage following Hurricane Helene in North Carolina. Using Federal Emergency Management Agency (FEMA) registration data for 32,780 owner-occupants with verified property losses, the study finds that, conditional on county, loss size, and applicant characteristics, homeowners insurance is associated with a 37.3-percentage-point lower probability of receiving repair assistance for non-flood damage but a 5.7-percentage-point higher probability for flood damage. Flood insurance is associated with a 42.1-percentage-point lower probability of receiving assistance for flood damage. These findings are consistent with FEMA&rsquo;s practice of offsetting insurance settlements against verified losses separately for each peril. Among homeowners with neither type of insurance, 42.6% of verified flood losses and 36.0% of verified non-flood losses remain uncovered by FEMA repair assistance, with unmet need concentrated among households experiencing large losses. Non-receipt of assistance among these homeowners is also strongly associated with unverified ownership status. Although insurance settlements are not observed, the findings highlight the importance of distinguishing insurance ownership from peril-specific coverage when assessing household reliance on public disaster assistance. The study contributes to the economics of disaster risk financing by illustrating how insurance exclusions and the design of public assistance jointly shape the financial protection available to disaster-affected households.</p>
+          </details>
+        </li>
       </ul>
 
       <h2>Work in Progress</h2>
@@ -130,5 +138,14 @@
   </footer>
 <script data-goatcounter="https://mahyarrezazadeh.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
+  <script>
+    document.querySelectorAll('a.abstract-toggle').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        var d = document.getElementById(a.getAttribute('aria-controls'));
+        if (d) { d.open = !d.open; }
+      });
+    });
+  </script>
 </body>
 </html>
